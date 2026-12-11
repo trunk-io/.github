@@ -9,7 +9,7 @@
   <a href="https://docs.trunk.io/" style="display: inline-block; margin: 2px 4px; padding: 6px 12px; background-color: #3737a8; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 500;">Read the docs</a>
   <a href="https://app.trunk.io/signup" style="display: inline-block; margin: 2px 4px; padding: 6px 12px; background-color: #218838; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 500;">Sign up for free</a>
   <a href="https://app.trunk.io/login" style="display: inline-block; margin: 2px 4px; padding: 6px 12px; background-color: #0056b3; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 500;">Log in</a>
-  <a href="https://calendly.com/trunk/demo" style="display: inline-block; margin: 2px 4px; padding: 6px 12px; background-color: #b45309; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 500;">Get a demo</a>
+  <a href="https://savvycal.com/ventsi/trunk-demo?utm_source=github&utm_medium=referral" style="display: inline-block; margin: 2px 4px; padding: 6px 12px; background-color: #b45309; color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 13px; font-weight: 500;">Get a demo</a>
 </p>
 
 # Trunk Platform
@@ -27,7 +27,7 @@ Teams typically start with whichever problem is more urgent, then expand as thei
 
 <summary>Want to see how it works? Have questions?</summary>
 
-[Schedule time here](https://calendly.com/trunk/demo) or email <support@trunk.io>
+[Schedule time here](https://savvycal.com/ventsi/trunk-demo?utm_source=github&utm_medium=referral) or email <support@trunk.io>
 
 </details>
 
